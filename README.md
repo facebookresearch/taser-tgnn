@@ -8,10 +8,9 @@
         conda install cuda -c nvidia/label/cuda-11.8.0
     ```
 
-3. Build temporal_sampling GPU operator
+3. Build temporal_sampling GPU operator. Run this from the repository root, where the later commands also run; the subshell returns you there:
     ```
-        cd src/temporal_sampling/
-        python setup.py build_ext --inplace
+        (cd src/temporal_sampling/ && python setup.py build_ext --inplace)
     ```
 
 ## Download and Preprocess Dataset
